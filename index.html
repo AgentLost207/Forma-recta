@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Representaciones de Rectas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Formas de representar una recta</h2>
+
+    <select id="formSelect" onchange="mostrarInputs()">
+      <option value="">-- Selecciona una forma --</option>
+      <option value="explicita">Explícita (y = mx + b)</option>
+      <option value="canonica">Canónica (x/a + y/b = 1)</option>
+      <option value="general">General (Ax + By + C = 0)</option>
+      <option value="vertical">Vertical (x = k)</option>
+      <option value="continua">Continua ((x - x1)/a = (y - y1)/b)</option>
+      <option value="parametrica">Paramétrica (x = x1 + t·v1, y = y1 + t·v2)</option>
+      <option value="puntopendiente">Punto-pendiente (y - y1 = m(x - x1))</option>
+    </select>
+
+    <div id="inputsContainer"></div>
+    <button onclick="graficar()">Graficar</button>
+
+    <canvas id="canvas" width="350" height="350"></canvas>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
